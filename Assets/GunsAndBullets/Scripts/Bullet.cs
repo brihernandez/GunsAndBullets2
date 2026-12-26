@@ -307,7 +307,6 @@ namespace GNB
                 if (hitSomething)
                 {
                     HandleImpactDamage(hitInfo);
-                    HandleExplosionDamage(hitInfo.point);
 
                     if (ExplodeOnImpact)
                         DestroyBulletFromExplosion(hitInfo.point, transform.rotation);
